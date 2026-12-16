@@ -1,5 +1,10 @@
 # rc: micro bump
 
+No code changes, just revising copyright statements and updating dependencies.
+
+
+# rubbl 0.3.3 (2026-10-15)
+
 There are no code changes in this release of the Rubbl CLI. There are, however,
 version bumps of the dependencies `anyhow`, `clap`, and `thiserror`.
 

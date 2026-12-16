@@ -1,5 +1,10 @@
 # rc: micro bump
 
+No code changes, just revising copyright statements and updating dependencies.
+
+
+# rubbl_visdata 0.3.3 (2026-10-15)
+
 No code changes; just bumping the `anyhow` version.
 
 

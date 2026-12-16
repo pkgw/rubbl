@@ -1,4 +1,4 @@
-// Copyright 2022 Peter Williams <peter@newton.cx> and collaborators
+// Copyright Peter Williams <peter@newton.cx> and collaborators
 // Licensed under the MIT License.
 
 /*! The main rubbl driver command

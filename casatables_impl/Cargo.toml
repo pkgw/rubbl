@@ -1,4 +1,4 @@
-# Copyright 2017-2020 Peter Williams <peter@newton.cx> and collaborators
+# Copyright Peter Williams <peter@newton.cx> and collaborators
 # Licensed under the MIT License.
 
 [package]
@@ -16,3 +16,6 @@ links = "casa"
 
 [build-dependencies]
 cc = { version = "1.2.63", features = ["parallel"] }
+
+[features]
+dysco = []

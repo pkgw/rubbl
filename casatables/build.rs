@@ -1,4 +1,4 @@
-// Copyright 2017-2020 Peter Williams <peter@newton.cx> and collaborators
+// Copyright Peter Williams <peter@newton.cx> and collaborators
 // Licensed under the MIT License.
 
 use std::env;
@@ -32,4 +32,9 @@ fn main() {
     // elimination may cause link issues when we actually try to link
     // executables.
     println!("cargo:rustc-link-lib=static=casatables_impl");
+    #[cfg(feature = "dysco")]
+    {
+        println!("cargo:rustc-link-lib=gsl");
+        println!("cargo:rustc-link-lib=gslcblas");
+    }
 }

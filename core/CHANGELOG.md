@@ -1,4 +1,13 @@
-# rc: micro bump
+# rc: minor bump
+
+- Update to require [ndarray] 0.17 (#619, @pkgw). If your code uses ndarray
+  directly, you should make sure to update the version requirement in your
+  `Cargo.toml` files correspondingly.
+
+[ndarray]: https://github.com/rust-ndarray/ndarray
+
+
+# rubbl_core 0.5.2 (2026-10-15)
 
 There are no code changes in this release. There are, however, version bumps of
 the dependencies `anyhow`, `clap`, and `thiserror`.

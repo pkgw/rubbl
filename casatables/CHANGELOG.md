@@ -1,5 +1,15 @@
 # rc: minor bump
 
+- Add optional Dysco compression support (#413, #607, @tikk3r, @d3v-null —
+  thanks!). It must be enabled by activating the `dysco` feature. Building this
+  support requires [GSL](https://www.gnu.org/software/gsl/) development files.
+  Without the feature, opening a Dysco-compressed column fails with an error
+  saying that the `dyscostman` library could not be found.
+- Update to the ndarray 0.17 series, tracking `rubbl_core`.
+
+
+# rubbl_casatables 0.10.0 (2026-10-15)
+
 - Add bulk column-range writes and tiled/SSM-cache table controls ([#601],
   @d3v-null). These can increase I/O efficiency by one or two orders of
   magnitude if used properly — see the pull request.
