@@ -1,4 +1,4 @@
-// Copyright 2017 Peter Williams
+// Copyright Peter Williams
 // Licensed under the MIT License.
 
 /*!

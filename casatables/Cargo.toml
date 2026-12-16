@@ -1,4 +1,4 @@
-# Copyright 2017-2022 Peter Williams <peter@newton.cx> and collaborators
+# Copyright Peter Williams <peter@newton.cx> and collaborators
 # Licensed under the MIT License.
 
 [package]
@@ -15,7 +15,7 @@ Interfacing to the CASA table format within the Rubbl framework.
 
 [package.metadata.internal_dep_versions]
 rubbl_casatables_impl = "2f305e7c9417a4825578a68a9cbaf73886de43b1"
-rubbl_core = "thiscommit:2024-08-12:zKS3IWN"
+rubbl_core = "thiscommit:2026-12-16:w5E6DPB"
 
 [dependencies]
 ndarray = "0.17.2"  # keep this in sync with core, etc.
