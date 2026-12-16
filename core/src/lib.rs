@@ -1,4 +1,4 @@
-// Copyright 2017-2023 Peter Williams and collaborators
+// Copyright Peter Williams and collaborators
 // Licensed under the MIT License.
 
 //! Core types and concepts of the Rubbl framework.

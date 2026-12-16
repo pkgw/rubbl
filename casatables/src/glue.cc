@@ -1,4 +1,4 @@
-// Copyright 2017-2020 Peter Williams <peter@newton.cx> and collaborators
+// Copyright Peter Williams <peter@newton.cx> and collaborators
 // Licensed under the MIT License.
 
 // Note that in CASA, an array shape like (4, 64) means that the most

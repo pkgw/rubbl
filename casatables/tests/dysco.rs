@@ -1,4 +1,4 @@
-// Copyright 2026 Peter Williams <peter@newton.cx> and collaborators
+// Copyright Peter Williams <peter@newton.cx> and collaborators
 // Licensed under the MIT License.
 
 //! Reading a table whose `DATA` and `WEIGHT_SPECTRUM` columns are stored with
