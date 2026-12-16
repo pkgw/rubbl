@@ -1,3 +1,8 @@
+# rubbl_miriad 0.3.4 (2026-12-16)
+
+No code changes, just revising copyright statements and updating dependencies.
+
+
 # rubbl_miriad 0.3.3 (2026-10-15)
 
 There are no code changes in this release. There are, however, version bumps of

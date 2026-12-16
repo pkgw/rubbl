@@ -1,9 +1,9 @@
-# Copyright 2017-2022 Peter Williams <peter@newton.cx> and collaborators
+# Copyright Peter Williams <peter@newton.cx> and collaborators
 # Licensed under the MIT License.
 
 [package]
 name = "rubbl_miriad"
-version = "0.3.3"
+version = "0.3.4"
 authors = ["Peter Williams <peter@newton.cx>"]
 license = "MIT"
 edition = "2018"

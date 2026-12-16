@@ -1,9 +1,9 @@
-# Copyright 2017-2020 Peter Williams <peter@newton.cx> and collaborators
+# Copyright Peter Williams <peter@newton.cx> and collaborators
 # Licensed under the MIT License.
 
 [package]
 name = "rubbl_casatables_impl"
-version = "0.4.35002"
+version = "0.5.35000"
 authors = ["Peter Williams <peter@newton.cx>"]
 license = "LGPL-2.0+"
 edition = "2018"
@@ -16,3 +16,6 @@ links = "casa"
 
 [build-dependencies]
 cc = { version = "1.2.63", features = ["parallel"] }
+
+[features]
+dysco = []

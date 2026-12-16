@@ -1,4 +1,4 @@
-// Copyright 2017 Peter Williams <peter@newton.cx> and collaborators
+// Copyright Peter Williams <peter@newton.cx> and collaborators
 // Licensed under the MIT License.
 
 /* We process this header with bindgen to create Rust prototypes for our glue

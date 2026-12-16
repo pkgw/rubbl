@@ -1,4 +1,4 @@
-// Copyright 2022 Peter Williams <peter@newton.cx> and collaborators
+// Copyright Peter Williams <peter@newton.cx> and collaborators
 // Licensed under the MIT License.
 
 /*! The main rubbl driver command
@@ -150,7 +150,7 @@ fn do_show(matches: &ArgMatches, nbe: &mut dyn NotificationBackend) -> Result<i3
 
         Some(("version-doi", _)) => {
             // For releases, this will be rewritten to the real DOI:
-            let doi = "10.5281/zenodo.23382962";
+            let doi = "10.5281/zenodo.25266726";
 
             if doi.starts_with("xx.") {
                 rn_warning!(

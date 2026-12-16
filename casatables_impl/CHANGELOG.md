@@ -1,3 +1,9 @@
+# rubbl_casatables_impl 0.5.35000 (2026-12-16)
+
+- Add optional Dysco support. See the release notes for the `rubbl_casatables`
+  crate for details.
+
+
 # rubbl_casatables_impl 0.4.35002 (2026-10-15)
 
 - No code changes; just bump `cc` to 1.2.63.

@@ -1,4 +1,4 @@
-// Copyright 2018-2020 Peter Williams
+// Copyright Peter Williams
 // Licensed under the MIT License.
 
 //! Access to FITS-format files.

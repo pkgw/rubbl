@@ -1,9 +1,9 @@
-# Copyright 2017-2022 Peter Williams <peter@newton.cx> and collaborators
+# Copyright Peter Williams <peter@newton.cx> and collaborators
 # Licensed under the MIT License.
 
 [package]
 name = "rubbl_casatables"
-version = "0.10.0"
+version = "0.11.0"
 authors = ["Peter Williams <peter@newton.cx>"]
 license = "MIT"
 edition = "2018"
@@ -14,14 +14,14 @@ Interfacing to the CASA table format within the Rubbl framework.
 """
 
 [package.metadata.internal_dep_versions]
-rubbl_casatables_impl = "thiscommit:2021-11-04:9Lgzrtq"
-rubbl_core = "thiscommit:2024-08-12:zKS3IWN"
+rubbl_casatables_impl = "2f305e7c9417a4825578a68a9cbaf73886de43b1"
+rubbl_core = "thiscommit:2026-12-16:w5E6DPB"
 
 [dependencies]
-ndarray = "0.16.1"
+ndarray = "0.17.2"  # keep this in sync with core, etc.
 never = "0.1.0"
-rubbl_casatables_impl = { version = ">=0.3.31100,<1", path = "../casatables_impl" }
-rubbl_core = { version = ">=0.5.0,<1", path = "../core" }
+rubbl_casatables_impl = { version = ">=0.5.35000,<1", path = "../casatables_impl" }
+rubbl_core = { version = ">=0.6.0,<1", path = "../core" }
 thiserror = "2.0.18"
 
 [build-dependencies]
@@ -30,7 +30,10 @@ cc = { version = "1.2.63", features = ["parallel"] }
 [dev-dependencies]
 anyhow = "1.0.102"
 clap = { version = "4.6.1", features = ["cargo"] }
-rubbl_core = { version = ">=0.5.0,<1", path = "../core", features = [
+rubbl_core = { version = ">=0.6.0,<1", path = "../core", features = [
     "notifications",
 ] }
 tempfile = "3.27.0"
+
+[features]
+dysco = ["rubbl_casatables_impl/dysco"]
